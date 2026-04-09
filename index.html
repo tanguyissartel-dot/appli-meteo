@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="descritpion" content="">
+        <title>Meteo</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="bases.css">
+    </head>
+    <body class="body">
+        <!-- partie main -->
+
+        <main class="main">
+            <section class="hero">
+                <div class="container hero-inner">
+                    <div class="block-top">
+                        <div class="top-left">
+                            <div class="card date" id="date"></div>
+                            
+                            <div class="card night-day" id="night-day"></div>
+                        </div>
+                        
+                        <div class="top-center">
+                            <div class=" card temperature" id="temperature"></div>
+                        </div>
+                        <div class="top-right">
+                            <div class="card lieu" id="lieu"></div>
+                            <div class="card boussole" id="boussole">
+                                <img class="boussole-fond" src="img/compass.png" alt="boussole">
+                                <img class="boussole-aiguille" src="img/compass-arrow.png" alt="aiguille">
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="card middle" id="parHeure"></div>
+                    <div class=" card bottom" id="parJour"></div>
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

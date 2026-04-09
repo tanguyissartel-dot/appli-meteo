@@ -1,0 +1,224 @@
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+.card{
+    box-shadow: inset 4px 4px 10px rgba(0, 0, 0, 0.3);
+    height: 5rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.3);
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+/*section top*/
+
+
+.body {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.block-top {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-bottom: 2%;
+    margin-top: 2rem;
+    height: 15rem;
+}
+.top-left {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex: 1;
+}
+
+.date {
+    height: 9rem;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-texte {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #343553;
+}
+
+.heure-texte{
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #343553;
+}
+
+.top-center {
+    flex: 2;
+}
+
+.temperature {
+    height: 15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+}
+
+#meteo-icon{
+    font-size: 80px;
+}
+
+#meteo-texte{
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+#meteo-temp{
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.top-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+div#lieu {
+    height: 4rem;
+}
+
+#boussole {
+    position: relative;
+    width: 100%;        
+    height: 100%;       
+    min-height: 200px;  
+}
+
+.boussole-fond {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.boussole-aiguille {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40px;
+    height: 120px;
+    transform: translate(-50%, -50%) rotate(0deg);
+    transform-origin: center center;
+}
+
+.card.middle {
+    height: 10rem;
+    margin-bottom: 2rem;
+}
+
+#parHeure {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto; /* scroll horizontal */
+    padding: 10px;
+}
+
+.card-hour {
+    min-width: 100px; 
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 600;
+    color: #343553;
+    font-size: 1.2rem;
+}
+
+
+.bottom{
+    height: 15rem;
+}
+
+#parJour {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.card-day {
+    min-width: 120px; 
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #343553;
+    font-size: 1.2rem;
+    font-weight: 600;
+    backdrop-filter: blur(5px);
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    .block-top {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .top-left,
+    .top-center,
+    .top-right {
+        width: 100%;
+    }
+
+    .card {
+        height: auto;
+        padding: 10px;
+    }
+
+    .temperature {
+        height: auto;
+    }
+
+    .date {
+        height: auto;
+    }
+
+    #meteo-icon {
+        font-size: 50px;
+    }
+
+    #parHeure {
+        gap: 0.5rem;
+    }
+
+    .card-hour {
+        min-width: 80px;
+        font-size: 0.9rem;
+    }
+
+    .card-day {
+        min-width: 90px;
+        font-size: 0.9rem;
+    }
+}
